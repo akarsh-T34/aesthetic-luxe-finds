@@ -1,0 +1,146 @@
+import type { RoomMakeover } from "@/types/content";
+
+export const ROOM_MAKEOVERS: RoomMakeover[] = [
+  {
+    id: "makeover-living-room",
+    title: "Luxury Living Room on a Budget",
+    slug: "luxury-living-room-on-a-budget",
+    room: "Living Room",
+    subtitle: "Create a Luxury-Looking Living Room Under $300 with tactile neutrals and warm lighting.",
+    heroImage: "/images/hero-living-room.jpg",
+    heroImageAlt: "Complete sunlit neutral living room makeover with linen sofa, travertine table, and lamp",
+    designConcept:
+      "Rather than replacing upholstered seating, this makeover anchors the room through surface styling and ambient glow: a sculptural ceramic lamp softens evening shadows, ivory boucle cushions add tactile depth to existing sofas, and a travertine tray + fluted vase pull the coffee table together like a magazine spread.",
+    styleDescription: "Warm Minimalist · Organic Modern · Neutral Editorial",
+    colorPalette: [
+      { name: "Warm Ivory", hex: "#F8F6F2" },
+      { name: "Travertine Beige", hex: "#E9E1D5" },
+      { name: "Champagne Brass", hex: "#C8A96A" },
+      { name: "Oatmeal Linen", hex: "#CFC4B4" },
+      { name: "Charcoal Anchor", hex: "#222222" },
+    ],
+    productSlugs: [
+      "minimalist-ceramic-table-lamp",
+      "ivory-boucle-throw-pillow-set",
+      "oatmeal-waffle-weave-throw",
+      "scalloped-travertine-catchall-tray",
+      "matte-fluted-ceramic-vase",
+    ],
+    status: "published",
+    lastUpdated: "2026-12-10",
+  },
+  {
+    id: "makeover-bedroom",
+    title: "Cozy Bedroom Essentials",
+    slug: "cozy-bedroom-essentials",
+    room: "Bedroom",
+    subtitle: "A serene boutique-hotel sleep sanctuary built around washed linen and diffused bedside glow.",
+    heroImage: "/images/cat-bedroom.jpg",
+    heroImageAlt: "Serene neutral bedroom makeover with layered oatmeal linen bedding and warm lamp",
+    designConcept:
+      "Clear nightstands and breathable natural textiles create instant calm at the end of the day. Layer a washed oatmeal duvet cover with a waffle-weave throw at the foot of the bed, and swap harsh bulbs for pleated linen bedside lamps paired with a fluted glass carafe.",
+    styleDescription: "Boutique Hotel · Soft Minimalist · Calm Neutral",
+    colorPalette: [
+      { name: "Crisp Linen", hex: "#FFFFFF" },
+      { name: "Soft Oatmeal", hex: "#E5DDD0" },
+      { name: "Warm Taupe", hex: "#9E9488" },
+      { name: "Antique Brass", hex: "#C8A96A" },
+      { name: "Espresso Wood", hex: "#3D352E" },
+    ],
+    productSlugs: [
+      "washed-oatmeal-linen-duvet-set",
+      "pleated-linen-bedside-lamp",
+      "fluted-bedside-water-carafe",
+      "oatmeal-waffle-weave-throw",
+    ],
+    status: "published",
+    lastUpdated: "2026-12-10",
+  },
+  {
+    id: "makeover-kitchen",
+    title: "Aesthetic Kitchen Upgrades",
+    slug: "aesthetic-kitchen-upgrades",
+    room: "Kitchen",
+    subtitle: "Elevate everyday prep surfaces with decanted glass dispensers, stoneware, and warm oak.",
+    heroImage: "/images/cat-organization.jpg",
+    heroImageAlt: "Aesthetic neutral kitchen island makeover with oak boards and stoneware",
+    designConcept:
+      "Kitchens feel instantly calmer when everyday bottles and utensils live in cohesive materials. Group your cooking oils on a walnut board beside a matte stoneware crock, and transition dry goods into matching bamboo-lid glass jars.",
+    styleDescription: "Warm European Kitchen · Functional Minimalism",
+    colorPalette: [
+      { name: "Honed Cream", hex: "#F5F1EA" },
+      { name: "Warm Oak", hex: "#B9946A" },
+      { name: "Amber Glass", hex: "#8E5A2B" },
+      { name: "Stoneware Chalk", hex: "#EAE5DC" },
+      { name: "Matte Charcoal", hex: "#222222" },
+    ],
+    productSlugs: [
+      "glass-olive-oil-dispenser-set",
+      "matte-stoneware-utensil-crock",
+      "acacia-walnut-serving-board",
+      "bamboo-lid-glass-pantry-jars",
+    ],
+    status: "published",
+    lastUpdated: "2026-12-10",
+  },
+  {
+    id: "makeover-bathroom",
+    title: "Spa-Like Bathroom",
+    slug: "spa-like-bathroom",
+    room: "Bathroom",
+    subtitle: "Quiet hotel-spa luxury using amber apothecary bottles, waffle towels, and stone trays.",
+    heroImage: "/images/cat-bathroom.jpg",
+    heroImageAlt: "Spa-like bathroom vanity makeover with travertine and amber dispensers",
+    designConcept:
+      "Eliminate bright plastic packaging around the sink. Amber glass dispensers resting on a carved travertine tray pair effortlessly with rolled waffle bath towels and an arched champagne-brass vanity mirror.",
+    styleDescription: "Organic Spa · Apothecary Neutral · Quiet Luxury",
+    colorPalette: [
+      { name: "Spa Ivory", hex: "#F8F6F2" },
+      { name: "Travertine", hex: "#DFD5C6" },
+      { name: "Amber Tint", hex: "#8A5424" },
+      { name: "Champagne Gold", hex: "#C8A96A" },
+      { name: "Eucalyptus Sage", hex: "#7F8B7E" },
+    ],
+    productSlugs: [
+      "amber-glass-soap-dispenser-duo",
+      "scalloped-travertine-catchall-tray",
+      "waffle-weave-luxury-bath-towels",
+      "arched-champagne-brass-mirror",
+      "fluted-acrylic-vanity-organizer",
+    ],
+    status: "published",
+    lastUpdated: "2026-12-10",
+  },
+  {
+    id: "makeover-home-office",
+    title: "Elegant Home Office",
+    slug: "elegant-home-office",
+    room: "Home Office",
+    subtitle: "A distraction-free editorial workspace with warm brass lighting and walnut organization.",
+    heroImage: "/images/cat-home-office.jpg",
+    heroImageAlt: "Elegant warm minimalist home office makeover with brass task lamp and oak desk",
+    designConcept:
+      "Good workspace design balances visual warmth with practical cable and paper control. A vegan leather desk mat defines the work zone, a walnut valet tray keeps daily tools neat, and a brushed brass desk lamp replaces harsh overhead glare.",
+    styleDescription: "Editorial Studio · Warm Modern · Focused Calm",
+    colorPalette: [
+      { name: "Alabaster", hex: "#F8F6F2" },
+      { name: "Sandstone", hex: "#E9E1D5" },
+      { name: "Walnut", hex: "#5C4433" },
+      { name: "Brushed Brass", hex: "#C8A96A" },
+      { name: "Charcoal", hex: "#222222" },
+    ],
+    productSlugs: [
+      "brushed-brass-architect-desk-lamp",
+      "walnut-desk-valet-organizer",
+      "vegan-leather-desk-mat",
+      "woven-seagrass-storage-basket",
+      "textured-plaster-wall-art-duo",
+    ],
+    status: "published",
+    lastUpdated: "2026-12-10",
+  },
+];
+
+export function getMakeoverBySlug(slug: string): RoomMakeover | undefined {
+  return ROOM_MAKEOVERS.find((m) => m.slug === slug);
+}
